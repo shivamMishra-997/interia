@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Interior & Exterior Designer</title>
+<meta name="description" content="Interior and exterior designer shaping villas, homes and workplaces from first sketch to last light.">
+<meta name="theme-color" content="#050505">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header>
+  <a class="logo" href="index.html" aria-label="Aarav Kapoor, home">SM</a>
+  <nav>
+    <a class="lk" href="capabilities.html">Capabilities</a><a class="lk" href="projects.html">Projects</a><a class="lk" href="about.html" aria-current="page">About</a><a class="lk" href="contact.html">Contact</a>
+    <button id="mb" aria-expanded="false" aria-controls="menu">Menu</button>
+  </nav>
+</header>
+<div id="menu" role="dialog" aria-label="Menu">
+  <a href="index.html">Home</a><a href="capabilities.html">Capabilities</a><a href="projects.html">Projects</a><a href="about.html" aria-current="page">About</a><a href="contact.html">Contact</a>
+</div>
+
+<main id="top">
+  <section class="sec about" id="about">
+    <figure><img loading="lazy" alt="Designed interior detail" src="https://images.pexels.com/photos/33685860/pexels-photo-33685860.jpeg" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/33685860/pexels-photo-33685860.jpeg'"></figure>
+    <div>
+      <h1>Every space carries a human imprint.</h1>
+      <p>Mine comes from listening first, drawing second, and staying on site until the last detail is right. Each project is one continuous thread from plot to furniture.</p>
+      <div class="stats"><div><b>12</b><span>Years of practice</span></div><div><b>80+</b><span>Homes delivered</span></div><div><b>6</b><span>Design awards</span></div></div>
+      <p class="sig">Aarav Kapoor, designer and site lead.</p>
+    </div>
+  </section>
+  <section class="sec">
+    <h2 class="h">What I hold to</h2>
+    <div class="grid"><div class="note"><h3>Listen first</h3><p>The brief starts with your habits, not with a style board.</p></div><div class="note"><h3>Draw before deciding</h3><p>Options are tested on paper, where changes are cheap.</p></div><div class="note"><h3>Honest materials</h3><p>Stone, timber and lime that age well and can be repaired.</p></div><div class="note"><h3>Stay to the end</h3><p>The design is only done when the built space matches it.</p></div></div>
+  </section>
+  <section class="sec">
+    <h2 class="h">Have a space in mind?</h2>
+    <a class="btn" href="contact.html">Start a project</a>
+  </section>
+</main>
+<footer><span>© 2026 Aarav Kapoor. Interior and exterior design.</span><a href="#top">Back to top</a><span>Sample concept website</span></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

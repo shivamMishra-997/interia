@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interior & Exterior Designer</title>
+<meta name="description" content="Interior and exterior designer shaping villas, homes and workplaces from first sketch to last light.">
+<meta name="theme-color" content="#050505">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header>
+  <a class="logo" href="index.html" aria-label="Aarav Kapoor, home">SM</a>
+  <nav>
+    <a class="lk" href="capabilities.html">Capabilities</a><a class="lk" href="projects.html">Projects</a><a class="lk" href="about.html">About</a><a class="lk" href="contact.html">Contact</a>
+    <button id="mb" aria-expanded="false" aria-controls="menu">Menu</button>
+  </nav>
+</header>
+<div id="menu" role="dialog" aria-label="Menu">
+  <a href="index.html" aria-current="page">Home</a><a href="capabilities.html">Capabilities</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <h1><span class="ln"><span>I design</span></span><span class="ln"><span>spaces</span></span><span class="ln"><span>that breathe.</span></span></h1>
+    <div class="row">
+      <p>Interior and exterior designer shaping villas, homes and workplaces, from the first sketch to the last light.</p>
+      <span class="hint">Scroll to follow the thread</span>
+    </div>
+  </section>
+  <section class="sec intro">
+    <h2>From how people live to how it feels.</h2>
+    <div class="meta">
+      <p>I join the rooms to the building around them, so the facade, the garden and the sofa all answer the same brief.</p>
+      <div class="chips"><span>Light</span><span>Form</span><span>Material</span></div>
+    </div>
+    <a class="go" href="projects.html">View projects</a>
+  </section>
+  <section class="sec">
+    <h2 class="h">Selected work</h2>
+    <div class="grid"><a class="card" href="projects.html"><figure style="--t:#2a1a14"><img loading="lazy" src="https://images.pexels.com/photos/29693417/pexels-photo-29693417.jpeg" alt="Aurora Residence" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/29693417/pexels-photo-29693417.jpeg'"></figure><h3>Aurora Residence</h3><p>Courtyard villa in Mumbai.</p></a><a class="card" href="projects.html"><figure style="--t:#242016"><img loading="lazy" src="https://images.pexels.com/photos/6538905/pexels-photo-6538905.jpeg" alt="The Quiet Room" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/6538905/pexels-photo-6538905.jpeg'"></figure><h3>The Quiet Room</h3><p>Stone and oak interiors in Ahmedabad.</p></a><a class="card" href="projects.html"><figure style="--t:#152433"><img loading="lazy" src="https://images.pexels.com/photos/13041123/pexels-photo-13041123.jpeg" alt="Monolith House" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/13041123/pexels-photo-13041123.jpeg'"></figure><h3>Monolith House</h3><p>Facade design in Pune.</p></a></div>
+  </section>
+  <section class="sec">
+    <h2 class="h">What I take on</h2>
+    <div class="grid"><div class="note"><h3>Homes</h3><p>Villas and apartments, planned around daily routines, storage and light.</p></div><div class="note"><h3>Workplaces</h3><p>Studios and offices with room to focus, meet and pause.</p></div><div class="note"><h3>Hospitality</h3><p>Cafés, restaurants and lobbies that feel welcoming and wear well.</p></div><div class="note"><h3>Gardens</h3><p>Courtyards, terraces and pool decks designed together with the house.</p></div></div>
+  </section>
+  <section class="sec">
+    <h2 class="h">What clients say</h2>
+    <div class="grid"><div class="note"><h3>“The house finally works.”</h3><p>Sample quote from a villa owner. Replace with a real client note.</p></div><div class="note"><h3>“No surprises on site.”</h3><p>Sample quote from an office client. Replace with a real client note.</p></div><div class="note"><h3>“Calm, warm and ours.”</h3><p>Sample quote from an apartment owner. Replace with a real client note.</p></div></div>
+  </section>
+  <section class="sec">
+    <h2 class="h">Have a space in mind?</h2>
+    <a class="btn" href="contact.html">Start a project</a>
+  </section>
+</main>
+<footer><span>© 2026 Aarav Kapoor. Interior and exterior design.</span><a href="#top">Back to top</a><span>Sample concept website</span></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

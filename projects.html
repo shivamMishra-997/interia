@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Interior & Exterior Designer</title>
+<meta name="description" content="Interior and exterior designer shaping villas, homes and workplaces from first sketch to last light.">
+<meta name="theme-color" content="#050505">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header>
+  <a class="logo" href="index.html" aria-label="Aarav Kapoor, home">SM</a>
+  <nav>
+    <a class="lk" href="capabilities.html">Capabilities</a><a class="lk" href="projects.html" aria-current="page">Projects</a><a class="lk" href="about.html">About</a><a class="lk" href="contact.html">Contact</a>
+    <button id="mb" aria-expanded="false" aria-controls="menu">Menu</button>
+  </nav>
+</header>
+<div id="menu" role="dialog" aria-label="Menu">
+  <a href="index.html">Home</a><a href="capabilities.html">Capabilities</a><a href="projects.html" aria-current="page">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</div>
+
+<main id="top">
+  <section class="sec" id="projects">
+    <h1 class="title">Projects</h1>
+    <p class="lead">Homes, workplaces and hospitality spaces, each shaped by its site, its climate and the people using it.</p>
+    <article class="pj"><figure><img loading="lazy" alt="Modern villa with a pool at dusk" src="https://images.pexels.com/photos/29693417/pexels-photo-29693417.jpeg" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/29693417/pexels-photo-29693417.jpeg'"></figure>
+      <div class="tx"><small>01 / Villa architecture</small><h3>Aurora Residence</h3><p>A courtyard villa that follows the sun from sunrise to dusk. Mumbai, India.</p><a class="go" href="contact.html">Explore project</a></div></article>
+    <article class="pj"><figure><img loading="lazy" alt="Warm minimal living room" src="https://images.pexels.com/photos/6538905/pexels-photo-6538905.jpeg" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/6538905/pexels-photo-6538905.jpeg'"></figure>
+      <div class="tx"><small>02 / Living interiors</small><h3>The Quiet Room</h3><p>Warm stone, oak and filtered light for slow evenings. Ahmedabad, India.</p><a class="go" href="contact.html">Explore project</a></div></article>
+    <article class="pj"><figure><img loading="lazy" alt="Contemporary house facade" src="https://images.pexels.com/photos/13041123/pexels-photo-13041123.jpeg" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/13041123/pexels-photo-13041123.jpeg '"></figure>
+      <div class="tx"><small>03 / Exterior and facade</small><h3>Monolith House</h3><p>Clean volumes, deep shadow lines and a single material. Pune, India.</p><a class="go" href="contact.html">Explore project</a></div></article>
+    <article class="pj"><figure><img loading="lazy" alt="Modern interior with sofa and large windows" src="https://images.pexels.com/photos/14187631/pexels-photo-14187631.jpeg" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/14187631/pexels-photo-14187631.jpeg'"></figure>
+      <div class="tx"><small>04 / Residential interiors</small><h3>Ember Apartment</h3><p>A compact home that feels generous through colour and joinery. Goa, India.</p><a class="go" href="contact.html">Explore project</a></div></article>
+    <article class="pj"><figure><img loading="lazy" alt="Glass and concrete modern house exterior" src="https://images.pexels.com/photos/13203183/pexels-photo-13203183.jpeg" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/13203183/pexels-photo-13203183.jpeg'"></figure>
+      <div class="tx"><small>05 / Landscape and exterior</small><h3>Terrace Nine</h3><p>Stepped gardens and a long pool that frame the view. Jaipur, India.</p><a class="go" href="contact.html">Explore project</a></div></article>
+    <article class="pj"><figure style="--t:#1d2a1c"><img loading="lazy" alt="Banyan House" src="https://images.pexels.com/photos/16242153/pexels-photo-16242153.jpeg" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/16242153/pexels-photo-16242153.jpeg'"></figure>
+      <div class="tx"><small>06 / Family home</small><h3>Banyan House</h3><p>Rooms arranged around an old tree, open to the breeze on two sides. Kochi, India.</p><a class="go" href="contact.html">Discuss a similar project</a></div></article>
+    <article class="pj"><figure style="--t:#2b2618"><img loading="lazy" alt="Lime and Teak Studio" src="https://images.pexels.com/photos/29039163/pexels-photo-29039163.jpeg" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/29039163/pexels-photo-29039163.jpeg'"></figure>
+      <div class="tx"><small>07 / Workplace</small><h3>Lime and Teak Studio</h3><p>Shared tables, quiet booths and soft daylight. Bengaluru, India.</p><a class="go" href="contact.html">Discuss a similar project</a></div></article>
+    <article class="pj"><figure style="--t:#3a1c10"><img loading="lazy" alt="Saffron Table" src="https://images.pexels.com/photos/18687582/pexels-photo-18687582.jpeg" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/18687582/pexels-photo-18687582.jpeg'"></figure>
+      <div class="tx"><small>08 / Restaurant</small><h3>Saffron Table</h3><p>Arched booths, terracotta floors and low warm light. Delhi, India.</p><a class="go" href="contact.html">Discuss a similar project</a></div></article>
+    <article class="pj"><figure style="--t:#14282a"><img loading="lazy" alt="Hillside Retreat" src="https://images.pexels.com/photos/33334956/pexels-photo-33334956.jpeg" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/33334956/pexels-photo-33334956.jpeg'"></figure>
+      <div class="tx"><small>09 / Holiday home</small><h3>Hillside Retreat</h3><p>Deep verandahs and local stone, sitting low on the slope. Shillong, India.</p><a class="go" href="contact.html">Discuss a similar project</a></div></article>
+    <article class="pj"><figure style="--t:#24202e"><img loading="lazy" alt="Courtyard Kitchen" src="https://images.pexels.com/photos/39148692/pexels-photo-39148692.jpeg" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/39148692/pexels-photo-39148692.jpeg'"></figure>
+      <div class="tx"><small>10 / Renovation</small><h3>Courtyard Kitchen</h3><p>A dark kitchen opened to a planted court. Chennai, India.</p><a class="go" href="contact.html">Discuss a similar project</a></div></article>
+    <article class="pj"><figure style="--t:#17204a"><img loading="lazy" alt="Indigo Lobby" src="https://images.pexels.com/photos/29649756/pexels-photo-29649756.jpeg" onerror="this.onerror=()=>this.remove();this.src='https://images.pexels.com/photos/29649756/pexels-photo-29649756.jpeg'"></figure>
+      <div class="tx"><small>11 / Hospitality</small><h3>Indigo Lobby</h3><p>Blue plaster, brass and woven screens. Udaipur, India.</p><a class="go" href="contact.html">Discuss a similar project</a></div></article>
+  </section>
+  <section class="sec">
+    <h2 class="h">Have a space in mind?</h2>
+    <a class="btn" href="contact.html">Start a project</a>
+  </section>
+</main>
+<footer><span>© 2026 Aarav Kapoor. Interior and exterior design.</span><a href="#top">Back to top</a><span>Sample concept website</span></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

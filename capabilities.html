@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capabilities | Interior & Exterior Designer</title>
+<meta name="description" content="Interior and exterior designer shaping villas, homes and workplaces from first sketch to last light.">
+<meta name="theme-color" content="#050505">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header>
+  <a class="logo" href="index.html" aria-label="Aarav Kapoor, home">SM</a>
+  <nav>
+    <a class="lk" href="capabilities.html" aria-current="page">Capabilities</a><a class="lk" href="projects.html">Projects</a><a class="lk" href="about.html">About</a><a class="lk" href="contact.html">Contact</a>
+    <button id="mb" aria-expanded="false" aria-controls="menu">Menu</button>
+  </nav>
+</header>
+<div id="menu" role="dialog" aria-label="Menu">
+  <a href="index.html">Home</a><a href="capabilities.html" aria-current="page">Capabilities</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</div>
+
+<main id="top">
+  <section class="sec cap" id="capabilities">
+    <h1>I design the room and the building around it.</h1>
+    <div class="cols">
+      <div><h3>Interiors</h3><ul>
+        <li><b>Space planning</b><span>Layouts that fit how you actually live.</span></li>
+        <li><b>Material and colour</b><span>Palettes you can touch before you approve them.</span></li>
+        <li><b>Lighting design</b><span>Light that changes with the hours of the day.</span></li>
+        <li><b>Custom furniture</b><span>Pieces drawn for one room only.</span></li>
+        <li><b>Styling</b><span>The final layer, placed with care.</span></li>
+      </ul></div>
+      <div><h3>Exteriors</h3><ul>
+        <li><b>Facade design</b><span>A first impression that holds up over years.</span></li>
+        <li><b>Landscape</b><span>Gardens that connect inside to outside.</span></li>
+        <li><b>Outdoor living</b><span>Terraces, pools and shaded courts.</span></li>
+        <li><b>3D visualisation</b><span>Walk through it before it is built.</span></li>
+        <li><b>Site supervision</b><span>Drawings that turn into real buildings.</span></li>
+      </ul></div>
+    </div>
+  </section>
+  <section class="sec">
+    <h2 class="h">How a project runs</h2>
+    <ol class="steps"><li><b>First conversation</b><p>We talk about how you live or work, your budget and your timing.</p></li><li><b>Site study</b><p>I measure the space and note light, wind, views and what should stay.</p></li><li><b>Concept</b><p>Plans, mood and material samples show the direction before any detail.</p></li><li><b>Detailed drawings</b><p>Every joint, fitting and finish is drawn and costed for the builders.</p></li><li><b>Build and handover</b><p>I visit the site, solve problems as they come and finish with styling.</p></li></ol>
+  </section>
+  <section class="sec">
+    <h2 class="h">Common questions</h2>
+    <div class="faq"><details><summary>Can you design just one room?</summary><p>Yes. A single room follows the same steps on a shorter schedule.</p></details><details><summary>Do you manage contractors?</summary><p>Site supervision can be added, covering visits, quality checks and coordination.</p></details><details><summary>How long does a home take?</summary><p>It depends on size and scope. You get a written schedule after the site study.</p></details><details><summary>Can my existing furniture stay?</summary><p>Of course. Pieces you love are measured and planned into the layout.</p></details></div>
+  </section>
+  <section class="sec">
+    <h2 class="h">Have a space in mind?</h2>
+    <a class="btn" href="contact.html">Start a project</a>
+  </section>
+</main>
+<footer><span>© 2026 Aarav Kapoor. Interior and exterior design.</span><a href="#top">Back to top</a><span>Sample concept website</span></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

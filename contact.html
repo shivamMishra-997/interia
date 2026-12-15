@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Interior & Exterior Designer</title>
+<meta name="description" content="Interior and exterior designer shaping villas, homes and workplaces from first sketch to last light.">
+<meta name="theme-color" content="#050505">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header>
+  <a class="logo" href="index.html" aria-label="Aarav Kapoor, home">SM</a>
+  <nav>
+    <a class="lk" href="capabilities.html">Capabilities</a><a class="lk" href="projects.html">Projects</a><a class="lk" href="about.html">About</a><a class="lk" href="contact.html" aria-current="page">Contact</a>
+    <button id="mb" aria-expanded="false" aria-controls="menu">Menu</button>
+  </nav>
+</header>
+<div id="menu" role="dialog" aria-label="Menu">
+  <a href="index.html">Home</a><a href="capabilities.html">Capabilities</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a>
+</div>
+
+<main id="top">
+  <section class="sec contact" id="contact">
+    <h1>Have a space worth <em>reimagining?</em> Let’s talk.</h1>
+    <form id="f">
+      <label>Your name<input name="n" required autocomplete="name"></label>
+      <label>Your email<input name="e" type="email" required autocomplete="email"></label>
+      <label class="w">Tell me about the space<textarea name="m" rows="3" required></textarea></label>
+      <button class="btn" type="submit">Send message</button><div id="ok" role="status"></div>
+    </form>
+  </section>
+  <section class="sec">
+    <h2 class="h">What happens next</h2>
+    <ol class="steps"><li><b>I read your note</b><p>Tell me the location, the size of the space and what is not working.</p></li><li><b>A short call</b><p>We check the fit, the budget range and the timing.</p></li><li><b>A site visit</b><p>I see the space and send a written scope and fee.</p></li></ol>
+  </section>
+  <section class="sec">
+    <h2 class="h">Before you write</h2>
+    <div class="faq"><details><summary>What should I send?</summary><p>A few photos, a rough floor plan if you have one and your ideal start date.</p></details><details><summary>Do you work outside your city?</summary><p>Yes, with planned site visits and video reviews in between.</p></details><details><summary>How are fees decided?</summary><p>By scope and area, agreed in writing before design work begins.</p></details></div>
+  </section>
+</main>
+<footer><span>© 2026 Aarav Kapoor. Interior and exterior design.</span><a href="#top">Back to top</a><span>Sample concept website</span></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
